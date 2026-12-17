@@ -8,6 +8,7 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/zuzanna-marciniak-54391938a/"><img src="https://img.shields.io/badge/LinkedIn-ff4fa3?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:marciniakzuzanna147@gmail.com"><img src="https://img.shields.io/badge/Email-ff4fa3?style=for-the-badge" alt="Email"></a>
 <a href="https://moai.edu.pl"><img src="https://img.shields.io/badge/MoAI%20Science%20Club-ff4fa3?style=for-the-badge" alt="MoAI Science Club"></a>
 </p>
 
@@ -21,7 +22,7 @@
 <tr>
 <td width="32%"><img src="assets/cat.gif" width="100%" alt="Pixel cat with a pink bow typing on a laptop"></td>
 <td valign="top">
-<p>I study at <b>Lublin University of Technology</b> and build products with <b>MoAI</b>, the university's artificial intelligence science club.</p>
+<p>I study <b>AI in Business Solutions</b> at <b>Lublin University of Technology</b> and build products with <b>MoAI</b>, the university's artificial intelligence science club.</p>
 <p>💗 <b>Role:</b> Product Lead with a Design Engineering mindset, from first idea to working demo</p>
 <p>💗 <b>Focus:</b> Agentic UX, where AI does the heavy lifting and people stay in control</p>
 <p>💗 <b>Learning:</b> AI Engineering, UX/UI and Automation</p>
@@ -127,10 +128,10 @@
 ### Languages
 
 <p align="center">
-<img src="https://img.shields.io/badge/Polish-ff4fa3?style=for-the-badge" alt="Polish">
-<img src="https://img.shields.io/badge/English-ff4fa3?style=for-the-badge" alt="English">
-<img src="https://img.shields.io/badge/Japanese-ff4fa3?style=for-the-badge" alt="Japanese">
-<img src="https://img.shields.io/badge/Spanish-ff4fa3?style=for-the-badge" alt="Spanish">
+<img src="https://img.shields.io/badge/Polish-Native-ff4fa3?style=for-the-badge&labelColor=1a0d14" alt="Polish: native">
+<img src="https://img.shields.io/badge/English-Fluent-ff4fa3?style=for-the-badge&labelColor=1a0d14" alt="English: fluent">
+<img src="https://img.shields.io/badge/Japanese-Advanced-ff4fa3?style=for-the-badge&labelColor=1a0d14" alt="Japanese: advanced">
+<img src="https://img.shields.io/badge/Spanish-Intermediate-ff4fa3?style=for-the-badge&labelColor=1a0d14" alt="Spanish: intermediate">
 </p>
 
 <p align="center"><img src="assets/divider.gif" width="100%" alt=""></p>
