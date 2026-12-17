@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/banner.gif" width="100%" alt="Zuzanna Marciniak. Product, Design Engineering, AI. Pixel art night sky with a heart-shaped moon and a cat with a laptop">
+<img src="assets/banner.gif" width="100%" alt="Zuzanna Marciniak. Product, Design Engineering, AI. Pixel art banner with gothic lettering, lace and a glossy glitter heart wrapped in barbed wire with a bow">
 </p>
 
 <p align="center">
@@ -14,13 +14,13 @@
 
 <p align="center"><img src="assets/divider.gif" width="100%" alt=""></p>
 
-## 🎀 About me
+## 💖 About me
 
 <p align="center"><img src="assets/terminal.gif" width="100%" alt="Pink terminal introducing Zuzanna Marciniak: product, design engineering, AI engineering, projects, languages, open to internships"></p>
 
 <table>
 <tr>
-<td width="32%"><img src="assets/cat.gif" width="100%" alt="Pixel cat with a pink bow typing on a laptop"></td>
+<td width="32%"><img src="assets/portrait.gif" width="100%" alt="Pixel art window with a portrait of Zuzanna hugging a glossy pink glitter heart"></td>
 <td valign="top">
 <p>I study <b>AI in Business Solutions</b> at <b>Lublin University of Technology</b> and build products with <b>MoAI</b>, the university's artificial intelligence science club.</p>
 <p>💗 <b>Role:</b> Product Lead with a Design Engineering mindset, from first idea to working demo</p>
@@ -34,7 +34,7 @@
 
 <p align="center"><img src="assets/divider.gif" width="100%" alt=""></p>
 
-## 🎀 Featured projects
+## 💖 Featured projects
 
 <table>
 <tr>
@@ -66,7 +66,7 @@
 
 <p align="center"><img src="assets/divider.gif" width="100%" alt=""></p>
 
-## 🎀 More projects
+## 💖 More projects
 
 <table>
 <tr>
@@ -97,7 +97,7 @@
 <p><a href="https://github.com/suzanne0401/slower-project">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Nychsio/hack-4-sage"><img src="assets/hack4sage.jpg" width="100%" alt="Illustration: a planet surrounded by a graph of chemical reactions"></a>
+<a href="https://github.com/Nychsio/hack-4-sage"><img src="assets/hack4sage.jpg" width="100%" alt="Illustration: a glossy heart surrounded by a graph of chemical reactions"></a>
 <h3>🎀 Hack-4-Sage</h3>
 <p><b>HACK-4-SAGES 2026</b></p>
 <p>Models exoplanet atmospheres as graphs of chemical reactions and looks for anomalies that could hint at unknown biochemistry.</p>
@@ -109,7 +109,7 @@
 
 <p align="center"><img src="assets/divider.gif" width="100%" alt=""></p>
 
-## 🎀 What I bring
+## 💖 What I bring
 
 <table>
 <tr>
@@ -120,26 +120,26 @@
 </table>
 
 <p align="center">
-<img src="https://img.shields.io/badge/GovTech-1a0d14?style=for-the-badge&color=1a0d14" alt="GovTech">
-<img src="https://img.shields.io/badge/HealthTech-1a0d14?style=for-the-badge&color=1a0d14" alt="HealthTech">
-<img src="https://img.shields.io/badge/SpaceTech-1a0d14?style=for-the-badge&color=1a0d14" alt="SpaceTech">
+<img src="https://img.shields.io/badge/GovTech-5c1742?style=for-the-badge&color=5c1742" alt="GovTech">
+<img src="https://img.shields.io/badge/HealthTech-5c1742?style=for-the-badge&color=5c1742" alt="HealthTech">
+<img src="https://img.shields.io/badge/SpaceTech-5c1742?style=for-the-badge&color=5c1742" alt="SpaceTech">
 </p>
 
 ### Languages
 
 <p align="center">
-<img src="https://img.shields.io/badge/Polish-Native-ff4fa3?style=for-the-badge&labelColor=1a0d14" alt="Polish: native">
-<img src="https://img.shields.io/badge/English-Fluent-ff4fa3?style=for-the-badge&labelColor=1a0d14" alt="English: fluent">
-<img src="https://img.shields.io/badge/Japanese-Advanced-ff4fa3?style=for-the-badge&labelColor=1a0d14" alt="Japanese: advanced">
-<img src="https://img.shields.io/badge/Spanish-Intermediate-ff4fa3?style=for-the-badge&labelColor=1a0d14" alt="Spanish: intermediate">
+<img src="https://img.shields.io/badge/Polish-Native-ff4fa3?style=for-the-badge&labelColor=5c1742" alt="Polish: native">
+<img src="https://img.shields.io/badge/English-Fluent-ff4fa3?style=for-the-badge&labelColor=5c1742" alt="English: fluent">
+<img src="https://img.shields.io/badge/Japanese-Advanced-ff4fa3?style=for-the-badge&labelColor=5c1742" alt="Japanese: advanced">
+<img src="https://img.shields.io/badge/Spanish-Intermediate-ff4fa3?style=for-the-badge&labelColor=5c1742" alt="Spanish: intermediate">
 </p>
 
 <p align="center"><img src="assets/divider.gif" width="100%" alt=""></p>
 
-## 🎀 GitHub stats
+## 💖 GitHub stats
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=suzanne0401&show_icons=true&hide_rank=true&hide=stars,issues&title_color=ff4fa3&text_color=ffb8d9&icon_color=ff4fa3&bg_color=100a0e&border_color=ff4fa3" height="170" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=suzanne0401&show_icons=true&hide_rank=true&hide=stars,issues&title_color=ff4fa3&text_color=ffb8d9&icon_color=ff4fa3&bg_color=210a19&border_color=ff4fa3" height="170" alt="GitHub statistics">
 </p>
 
 <p align="center">
