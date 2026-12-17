@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=900&color=FF4FA3&center=true&vCenter=true&width=700&height=50&lines=Product+Lead+and+Design+Engineering;Agentic+UX+and+AI+Engineering;GovTech%2C+HealthTech%2C+SpaceTech;Open+to+internships" alt="Product Lead and Design Engineering. Agentic UX and AI Engineering. GovTech, HealthTech, SpaceTech. Open to internships.">
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=900&color=FF4FA3&center=true&vCenter=true&width=700&height=50&lines=Product+Lead+and+Design+Engineering;Woman+in+Tech;Agentic+UX+and+AI+Engineering;GovTech%2C+HealthTech%2C+SpaceTech;Open+to+internships" alt="Product Lead and Design Engineering. Woman in Tech. Agentic UX and AI Engineering. GovTech, HealthTech, SpaceTech. Open to internships.">
 </p>
 
 <p align="center">
@@ -16,20 +16,30 @@
 
 ## 💖 About me
 
-<p align="center"><img src="assets/terminal.gif" width="100%" alt="Pink terminal introducing Zuzanna Marciniak: product, design engineering, AI engineering, projects, languages, open to internships"></p>
+<p align="center"><img src="assets/terminal.gif" width="100%" alt="Pink terminal introducing Zuzanna Marciniak, Product Lead and woman in tech: product, design engineering, AI engineering, projects, skills, open to internships"></p>
 
 <table>
 <tr>
 <td width="32%"><img src="assets/portrait.gif" width="100%" alt="Pixel art window with a portrait of Zuzanna hugging a glossy pink glitter heart"></td>
 <td valign="top">
+<p><b>Product Lead. Woman in tech.</b></p>
+<p>I lead teams from the first idea to a working demo and stay close to both the design and the code.</p>
 <p>I study <b>AI in Business Solutions</b> at <b>Lublin University of Technology</b> and build products with <b>MoAI</b>, the university's artificial intelligence science club.</p>
-<p>💗 <b>Role:</b> Product Lead with a Design Engineering mindset, from first idea to working demo</p>
-<p>💗 <b>Focus:</b> Agentic UX, where AI does the heavy lifting and people stay in control</p>
-<p>💗 <b>Learning:</b> AI Engineering, UX/UI and Automation</p>
-<p>💗 <b>Looking for:</b> an internship where product, design and AI meet</p>
-<p>💗 <b>Off the clock:</b> games, music and graphic design</p>
+<p>My focus is <b>Agentic UX</b>: products where AI does the heavy lifting and people make the decisions.</p>
+<p><b>Looking for:</b> an internship where product, design and AI meet.</p>
+<p><b>Interests:</b> games, music and graphic design.</p>
 </td>
 </tr>
+</table>
+
+<table>
+<tr><td width="32%"><b>Product leadership</b></td><td>Product direction, scoping, team coordination, pitching</td></tr>
+<tr><td><b>Design</b></td><td>UX/UI, product design, agentic UX, accessibility (WCAG 2.1 AA)</td></tr>
+<tr><td><b>AI and machine learning</b></td><td>AI assistants with cited sources, human-in-the-loop design, Python, scikit-learn</td></tr>
+<tr><td><b>Frontend</b></td><td>React, Next.js, TypeScript, JavaScript, Tailwind CSS</td></tr>
+<tr><td><b>Backend</b></td><td>FastAPI, Flask, PostgreSQL, Prisma, role-based access control</td></tr>
+<tr><td><b>iOS development</b></td><td>Swift, Bluetooth Low Energy, data transfer with QR codes</td></tr>
+<tr><td><b>Quality and delivery</b></td><td>Automated testing, CI/CD with GitHub Actions, technical documentation</td></tr>
 </table>
 
 <p align="center"><img src="assets/divider.gif" width="100%" alt=""></p>
